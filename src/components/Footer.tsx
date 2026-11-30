@@ -16,13 +16,13 @@ export function Footer() {
               <picture className="block shrink-0">
                 <source srcSet="./assets/dream-home-estates-logo.webp" type="image/webp" />
                 <img
-                  src="./assets/aistudio/file_00000000e3c881fda4effd9fd91303c5_d3ea1acb.png"
-                  alt="Dream Home Estates"
-                  width={136}
-                  height={68}
+                  src="./assets/dream-home-estates-logo.png"
+                  alt="Dream Home Estates – Your Dream Property, Our Commitment"
+                  width={133}
+                  height={80}
                   loading="lazy"
                   decoding="async"
-                  className="h-14 sm:h-16 w-auto object-contain block select-none"
+                  className="h-16 sm:h-20 w-auto object-contain block select-none"
                 />
               </picture>
             </a>

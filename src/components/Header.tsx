@@ -18,19 +18,19 @@ export function Header() {
 
   return (
     <header className="sticky top-0 z-40 bg-[#FAF9F6]/95 backdrop-blur-sm border-b border-[#E4E2DC]">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 sm:h-[72px] flex items-center justify-between gap-8">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-[72px] sm:h-20 flex items-center justify-between gap-8">
         <a
           href="#home"
           aria-label="Dream Home Estates Home"
-          className="inline-flex items-center shrink-0 py-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1B4D3E] rounded-sm"
+          className="inline-flex items-center shrink-0 bg-[#181A1F] px-3 py-1.5 rounded-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1B4D3E]"
         >
           <picture className="block shrink-0">
             <source srcSet="./assets/dream-home-estates-logo.webp" type="image/webp" />
             <img
-              src="./assets/aistudio/file_00000000e3c881fda4effd9fd91303c5_d3ea1acb.png"
-              alt="Dream Home Estates"
-              width={112}
-              height={56}
+              src="./assets/dream-home-estates-logo.png"
+              alt="Dream Home Estates – Your Dream Property, Our Commitment"
+              width={96}
+              height={58}
               decoding="async"
               fetchPriority="high"
               className="h-11 sm:h-12 md:h-[54px] w-auto object-contain block select-none"
