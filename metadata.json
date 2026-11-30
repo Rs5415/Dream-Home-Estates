@@ -1,0 +1,6 @@
+{
+  "name": "Dream Home Estates",
+  "description": "Trusted real estate consultancy in Deoghar, Jharkhand for residential apartments, villas, commercial spaces, and plotted land investments.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
